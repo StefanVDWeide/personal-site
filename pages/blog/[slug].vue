@@ -4,7 +4,7 @@
       <NuxtImg
         v-if="slug && imageExists"
         class="w-full mb-12"
-        :src="`/images/projects/${slug}/cover-image.png`"
+        :src="`/images/blog/${slug}/cover-image.png`"
         @error="imageExists = false"
       />
       <h1 class="text-4xl font-extrabold">{{ post.title }}</h1>
