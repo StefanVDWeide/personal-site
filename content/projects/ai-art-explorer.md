@@ -1,6 +1,6 @@
 ---
-title: 'An AI Art Search Engine'
-description: 'Search through more than half a million artworks by describing what you are looking for'
+title: "An AI Art Search Engine"
+description: "Search through more than half a million artworks by describing what you are looking for"
 path: /projects/ai-art-explorer
 date: 2024-12-13
 category: project
