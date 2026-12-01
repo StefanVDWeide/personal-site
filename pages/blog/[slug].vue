@@ -2,10 +2,9 @@
   <div v-if="post" class="w-full lg:w-1/2 justify-self-center min-h-screen">
     <div class="mb-12">
       <NuxtImg
-        v-if="slug && imageExists"
+        v-if="post.coverImage"
         class="w-full mb-12"
-        :src="`/images/blog/${slug}/cover-image.png`"
-        @error="imageExists = false"
+        :src="post.coverImage"
       />
       <h1 class="text-4xl font-extrabold">{{ post.title }}</h1>
       <span class="text-gray-500 text-sm"
@@ -23,9 +22,6 @@
 <script setup lang="ts">
 // Setup composables
 const route = useRoute();
-const slug = route.params.slug as string;
-
-const imageExists = ref(true);
 
 // Fetch blog post data
 const { data: post } = await useAsyncData(route.path, () =>

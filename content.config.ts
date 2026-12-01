@@ -11,6 +11,7 @@ export default defineContentConfig({
       schema: z.object({
         date: z.string(),
         category: z.string(),
+        coverImage: z.string().optional(),
         ogImage: defineOgImageSchema(),
         sitemap: defineSitemapSchema({ name: "blog" }),
       }),

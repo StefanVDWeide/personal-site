@@ -4,6 +4,7 @@ description: "Large players are trying to keep the cost of AI use down. Slowly w
 path: /blog/deterministic-tools-with-probabilistic-interfaces
 date: 2026-11-30
 category: tooling
+coverImage: /images/blog/deterministic-tools-with-probabilistic-interfaces/cover-image.png
 ogImage:
   component: BlogPost
   props:
